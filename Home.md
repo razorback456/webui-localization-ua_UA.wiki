@@ -10,7 +10,7 @@
 - [Інсталяція і запуск на  AMD GPUs](Install-and-Run-on-AMD-GPUs)
 - [Інсталяція і запуск на Apple Silicon](Installation-on-Apple-Silicon) 
 - [Command Line Аргументи та налаштування](Command-Line-Arguments-and-Settings)
-- [Оптимізація](Optimizations)
+- [Оптимізація](Оптимізація)
 - [Custom scripts](Custom-Scripts)
   - [Розробка власних скриптів](Developing-custom-scripts)
 - [Плагіни](Extensions)
