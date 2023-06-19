@@ -1,7 +1,7 @@
 **Stable Diffusion web UI** це інтерфейс браузера для Stable Diffusion на основі бібліотеки Gradio.
 
 - [Особливості](Features)
-  - [Інверсний Текст](Текстова інверсія)
+  - [Інверсний Текст](Textual inversion)
   - [Негативний промт](Negative-prompt)
 - [Seed breaking changes](Seed-breaking-changes)
 - [Dependencies](Dependencies)
