@@ -1,6 +1,6 @@
 **Stable Diffusion web UI** is a browser interface for Stable Diffusion based on Gradio library.
 
-- [Features](Features)
+- [Features](1Features)
   - [Textual Inversion](Textual-Inversion)
   - [Negative prompt](Negative-prompt)
 - [Seed breaking changes](Seed-breaking-changes)
