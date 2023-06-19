@@ -11,7 +11,7 @@
 - [Інсталяція і запуск на Apple Silicon](Installation-on-Apple-Silicon) 
 - [Command Line Аргументи та налаштування](Command-Line-Arguments-and-Settings)
 - [Оптимізація](Оптимізація)
-- [Custom scripts](Custom-Scripts)
+- [Користувацькі скрипти](Custom-Scripts)
   - [Розробка власних скриптів](Developing-custom-scripts)
 - [Плагіни](Extensions)
   - [Розробка плагінів](Developing-extensions)
